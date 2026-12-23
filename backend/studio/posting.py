@@ -462,6 +462,37 @@ def schedule(start, end) -> dict:
             "waiting": waiting(), "day_limit": int(accounts.settings().get("day_limit", 3))}
 
 
+def insights() -> dict:
+    """What is working: the views of the last 14 days (as long as views are refreshed), per clip and per type of moment."""
+    since, seen, posted = time.time() - 14 * 86400, {}, 0
+    for p in _mine():
+        if p["status"] != "posted" or (p.get("posted_at") or 0) < since:
+            continue
+        posted += 1
+        if p.get("views") is None:       # not counted yet: that is not the same as nobody watching
+            continue
+        row = seen.get((p["job"], p["clip"]))
+        if row is None:                  # one clip on two channels is one clip, with its views added up
+            job = jobs.get(p["job"])
+            clip = next((c for c in job["clips"] if c["id"] == p["clip"]), None) if job else None
+            row = seen[(p["job"], p["clip"])] = {"title": p.get("title") or "Clip", "url": "", "views": 0, "best": -1,
+                                                 "category": (clip or {}).get("category") or "other"}
+        row["views"] += p["views"]
+        if p["views"] > row["best"]:     # the link goes to where it did best
+            row["best"], row["url"] = p["views"], p.get("url") or ""
+    clips = sorted(seen.values(), key=lambda r: -r["views"])
+    groups = {}
+    for r in clips:
+        groups.setdefault(r["category"], []).append(r["views"])
+    types = sorted(({"category": k, "clips": len(v), "average": round(sum(v) / len(v))} for k, v in groups.items()),
+                   key=lambda t: -t["average"])
+    # a winner is only named when two types have three clips each, and one is really ahead
+    fair = [t for t in types if t["clips"] >= 3 and t["category"] != "other"]
+    winner = fair[0]["category"] if len(fair) >= 2 and fair[0]["average"] > fair[1]["average"] else ""
+    return {"posted": posted, "counted": len(clips), "winner": winner, "types": types,
+            "top": [{k: r[k] for k in ("title", "url", "views", "category")} for r in clips[:3]]}
+
+
 def overview() -> dict:
     today = _day(time.time())
     _posts = _mine()  # everything below is about the signed-in user only
@@ -498,7 +529,7 @@ def overview() -> dict:
             posted[_day(p["posted_at"])] += 1
             views[_day(p["posted_at"])] += p["views"] or 0
     daily = [{"day": d, "clips": made[d], "posted": posted[d], "views": views[d]} for d in days]
-    return {"paused": accounts.settings()["paused"], "creators": rows, "posts": show, "daily": daily,
+    return {"paused": accounts.settings()["paused"], "creators": rows, "posts": show, "daily": daily, "insights": insights(),
             "alerts": alerts.configured(), "recording": len(live.active_mine())}
 
 
