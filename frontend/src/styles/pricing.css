@@ -11,8 +11,6 @@
 .pr-deal-clock div{ min-width:72px; border:1px solid #333; border-radius:12px; padding:10px 8px; text-align:center; }
 .pr-deal-clock b{ display:block; font-family:var(--font-heading); font-size:32px; font-weight:600; line-height:1.1; font-variant-numeric:tabular-nums; color:var(--accent); }
 .pr-deal-clock span{ font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:#bdbdbd; }
-.pr-deal-over{ background:var(--alt); color:var(--ink); }
-.pr-deal-over p{ margin:0; }
 
 .pr-heading{ text-align:center; max-width:720px; margin:56px auto 40px; }
 .pr-heading h1{ font-size:var(--h1); margin:12px 0 16px; }

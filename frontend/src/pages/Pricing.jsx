@@ -43,9 +43,7 @@ const AppLink = () => (APP_HOME ? <a href={APP_HOME}>{APP_HOST}</a> : APP_HOST);
 
 const faq = (dealOn) => [
   ['Is this a subscription?', 'No. You pay once and get your clips. Nothing renews, nothing to cancel.'],
-  dealOn
-    ? ['What happens after the launch deal?', 'The launch price ends Sunday 22 November, 11:59 PM PT. After that the plans go back to their normal price.']
-    : ['Is there still a launch deal?', 'The launch price ran until Sunday 22 November. Plans are now at their normal price.'],
+  ...(dealOn ? [['What happens after the launch deal?', 'The launch price ends Sunday 22 November, 11:59 PM PT. After that the plans go back to their normal price.']] : []),
   ['What counts as a clip?', 'One finished vertical clip, ready to post. We make about 6 to 10 clips from each stream, and a stream can be up to 4 hours long.'],
   ['When can I start clipping?', <>Right now. Sign in at <AppLink /> with the same Google account and paste a stream link.</>],
   ['Can I get a refund?', 'Yes. Within 48 hours of buying, or if you have used fewer than 10 clips, just ask and we refund you.'],
@@ -63,14 +61,7 @@ const Check = () => (
 
 function DealTimer() {
   const c = useCountdown(DEAL_ENDS);
-  if (c.over) {
-    return (
-      <div className="pr-deal pr-deal-over">
-        <div className="small-text">Launch deal ended</div>
-        <p>Plans are back at their normal price.</p>
-      </div>
-    );
-  }
+  if (c.over) return null;   // nothing to announce once the deal has ended
   return (
     <div className="pr-deal" role="timer" aria-label="Time left on the launch price">
       <div className="pr-deal-head">
