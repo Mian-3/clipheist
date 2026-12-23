@@ -76,7 +76,7 @@ export default function Landing() {
                     <div className="animate-on-load"><div className="small-text">Zero editing</div></div>
                   </div>
                   <div className="hero-content-holder">
-                    <div className="animate-on-load"><div className="small-text label">Auto-posted to</div></div>
+                    <div className="animate-on-load"><div className="small-text label">Made for</div></div>
                     <div className="animate-on-load"><div className="small-text">TikTok</div></div>
                     <div className="animate-on-load"><div className="small-text">YouTube Shorts</div></div>
                     <div className="animate-on-load"><div className="small-text">Instagram Reels</div></div>
@@ -96,10 +96,10 @@ export default function Landing() {
 
           <div className="hero-paragraph-holder">
             <div className="hero-holder">
-              <div className="animate-on-load"><h2 className="h5-like no-margins" style={{fontSize: 'var(--h5)'}}>Drop your GTA 6 stream link. ClipHeist clips it and posts it.</h2></div>
+              <div className="animate-on-load"><h2 className="h5-like no-margins" style={{fontSize: 'var(--h5)'}}>Drop your GTA 6 stream link. Get back clips ready to post.</h2></div>
             </div>
             <div className="hero-paragraph-container">
-              <div className="animate-on-load"><p>ClipHeist finds the best moments in your stream, cuts them into vertical clips and posts them to TikTok, YouTube Shorts and Instagram Reels for you. No editing. Built for GTA 6 streamers and clippers.</p></div>
+              <div className="animate-on-load"><p>ClipHeist finds the best moments in your stream and cuts them into captioned vertical clips for TikTok, YouTube Shorts and Instagram Reels. No editing. Built for GTA 6 streamers and clippers.</p></div>
               <div className="hero-button-holder">
                 <div className="animate-on-load">
                   <a href="#waitlist" className="button js-to-waitlist">
@@ -131,7 +131,7 @@ export default function Landing() {
                   <div className="fade-in-on-scroll"><div className="paragraph-title">What ClipHeist does</div></div>
                   <div className="title-animation"><div className="fade-in-on-scroll"><h2 className="h4-style split-words">Drop your stream link. ClipHeist does the rest.</h2></div></div>
                 </div>
-                <div className="fade-in-on-scroll"><p>One link in. Clips made, posted and improved over time. You never open an editor.</p></div>
+                <div className="fade-in-on-scroll"><p>One link in. Captioned vertical clips out. You never open an editor.</p></div>
               </div>
               <div className="core">
                 <div className="core-card you">
@@ -147,19 +147,19 @@ export default function Landing() {
                   <div className="core-foot"><span className="tag">Best moments</span><span className="tag">9:16</span></div>
                 </div>
                 <div className="core-card">
-                  <div className="core-label"><span>03</span><span>Auto-upload</span></div>
-                  <h3 className="core-title">Posted for you</h3>
-                  <p className="core-text">Clips go straight to your channels. No downloading, no uploading.</p>
+                  <div className="core-label"><span>03</span><span>Posting</span></div>
+                  <h3 className="core-title">Ready to post</h3>
+                  <p className="core-text">Download your clips for any app. On Premium, they auto-post to YouTube Shorts.</p>
                   <div className="core-foot"><span className="tag">TikTok</span><span className="tag">Shorts</span><span className="tag">Reels</span></div>
                 </div>
                 <div className="core-card">
-                  <div className="core-label"><span>04</span><span>Auto-analysis</span></div>
-                  <h3 className="core-title">Learns your channel</h3>
-                  <p className="core-text">It studies which clips work on your channel and which don't, then makes more of what works.</p>
+                  <div className="core-label"><span>04</span><span>Tracking</span></div>
+                  <h3 className="core-title">See what works</h3>
+                  <p className="core-text">Clips you post to YouTube through ClipHeist show their views in one place, so you know what to post next.</p>
                   <div className="core-foot"><div className="core-bars" aria-hidden="true"><i style={{height: '30%'}}></i><i style={{height: '45%'}}></i><i style={{height: '38%'}}></i><i className="up" style={{height: '70%'}}></i><i style={{height: '52%'}}></i><i className="up" style={{height: '86%'}}></i><i className="up" style={{height: '100%'}}></i></div></div>
                 </div>
               </div>
-              <div className="core-strip fade-in-on-scroll"><p>Just stream. Clipping, posting and learning what works is on us, so you can focus on growing and getting monetized.</p><a href="#waitlist" className="nav-cta js-to-waitlist">Start clipping</a></div>
+              <div className="core-strip fade-in-on-scroll"><p>Just stream. Finding the moments, cutting and captioning is on us, so you can focus on growing.</p><a href="#waitlist" className="nav-cta js-to-waitlist">Start clipping</a></div>
             </div>
           </div>
         </div>
@@ -262,9 +262,9 @@ export default function Landing() {
               <div className="grid-title">
                 <div className="grid-title-container">
                   <div className="fade-in-on-scroll"><div className="paragraph-title">How it works</div></div>
-                  <div className="title-animation"><div className="heading-holder l"><div className="fade-in-on-scroll"><h2 className="h4-style split-words">From stream link to posted clip without touching a timeline.</h2></div></div></div>
+                  <div className="title-animation"><div className="heading-holder l"><div className="fade-in-on-scroll"><h2 className="h4-style split-words">From stream link to ready clip without touching a timeline.</h2></div></div></div>
                 </div>
-                <div className="fade-in-on-scroll"><p>You bring the stream. ClipHeist does the watching, the cutting, the cropping and the posting.</p></div>
+                <div className="fade-in-on-scroll"><p>You bring the stream. ClipHeist does the watching, the cutting, the cropping and the captions.</p></div>
               </div>
             </div>
           </div>
@@ -284,14 +284,14 @@ export default function Landing() {
                         <div className="services-text _1"><div className="h2-style">Paste your link</div></div>
                         <div className="services-text _2"><div className="h2-style">We find the moments</div></div>
                         <div className="services-text _3"><div className="h2-style">Cropped to vertical</div></div>
-                        <div className="services-text _4"><div className="h2-style">Posted for you</div></div>
+                        <div className="services-text _4"><div className="h2-style">Ready to post</div></div>
                       </div>
                     </div>
                     <div className="services-desc-holder">
                       <p className="services-desc on">Drop in the link to your GTA 6 stream. That's the only thing ClipHeist needs from you.</p>
                       <p className="services-desc">ClipHeist goes through the whole stream and pulls out the best moments, so you don't have to rewatch hours of footage.</p>
                       <p className="services-desc">Every moment comes back reframed as a vertical 9:16 clip, made for phones.</p>
-                      <p className="services-desc">ClipHeist publishes your clips straight to TikTok, YouTube Shorts and Instagram Reels. No editing, no uploading.</p>
+                      <p className="services-desc">Download clips sized for TikTok, Shorts and Reels. On Premium, ClipHeist auto-posts to YouTube Shorts for you.</p>
                     </div>
                   </div>
                   <div className="yellow-box"><span className="paragraph-title">Step</span><span className="paragraph-title step-num">01 / 04</span></div>
@@ -303,7 +303,7 @@ export default function Landing() {
                     <div className="p-link">
                       <div className="p-label">Your stream link</div>
                       <div className="p-input"><span className="url"><span className="typed"></span><span className="caret"></span></span><span className="go">Find clips</span></div>
-                      <div className="p-note"><i></i>No editor, no timeline, no uploading.</div>
+                      <div className="p-note"><i></i>No editor, no timeline.</div>
                     </div>
                   </div>
                   {/* 2: moments */}
@@ -358,10 +358,10 @@ export default function Landing() {
                 </div>
               </div>
               <div className="testimonial-holder">
-                <div className="testimonial-item"><div><h3>What is ClipHeist?</h3><p>A tool that turns your GTA 6 streams into short vertical clips that are ready to post. Drop a link and ClipHeist makes the clips and posts them for you.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">01</div><div className="testimonial-content"><div className="paragraph-title">The basics</div><p className="no-margins">Product</p></div></div></div>
+                <div className="testimonial-item"><div><h3>What is ClipHeist?</h3><p>A tool that turns your GTA 6 streams into short vertical clips that are ready to post. Drop a link and ClipHeist finds the moments and makes the clips.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">01</div><div className="testimonial-content"><div className="paragraph-title">The basics</div><p className="no-margins">Product</p></div></div></div>
                 <div className="testimonial-item"><div><h3>Who is it for?</h3><p>GTA 6 streamers who want short-form content without editing, and clippers who cut streams for other creators.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">02</div><div className="testimonial-content"><div className="paragraph-title">Audience</div><p className="no-margins">Streamers + clippers</p></div></div></div>
-                <div className="testimonial-item"><div><h3>Do I need to edit anything?</h3><p>No. ClipHeist finds the moments, crops them to vertical and posts them for you.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">03</div><div className="testimonial-content"><div className="paragraph-title">Workflow</div><p className="no-margins">No editing</p></div></div></div>
-                <div className="testimonial-item"><div><h3>Where do the clips get posted?</h3><p>ClipHeist posts them straight to TikTok, YouTube Shorts and Instagram Reels.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">04</div><div className="testimonial-content"><div className="paragraph-title">Platforms</div><p className="no-margins">Shorts, Reels, TikTok</p></div></div></div>
+                <div className="testimonial-item"><div><h3>Do I need to edit anything?</h3><p>No. ClipHeist finds the moments, crops them to vertical and adds the captions.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">03</div><div className="testimonial-content"><div className="paragraph-title">Workflow</div><p className="no-margins">No editing</p></div></div></div>
+                <div className="testimonial-item"><div><h3>Where do the clips get posted?</h3><p>Download them and post anywhere: TikTok, Shorts or Reels. The Premium plan can also auto-post to YouTube Shorts.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">04</div><div className="testimonial-content"><div className="paragraph-title">Platforms</div><p className="no-margins">Shorts, Reels, TikTok</p></div></div></div>
                 <div className="testimonial-item"><div><h3>Can I try it free?</h3><p>Yes. Sign in with Google and get 3 free clips (small watermark). No card needed.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">05</div><div className="testimonial-content"><div className="paragraph-title">Free trial</div><p className="no-margins">3 clips, no card</p></div></div></div>
                 <div className="testimonial-item"><div><h3>Is it open now?</h3><p>Yes. GTA 6 is out (19 November 2026) and ClipHeist is open. Sign in with Google, paste a stream link and get your clips in minutes.</p></div><div className="testimonial-user-holder"><div className="testimonial-user">06</div><div className="testimonial-content"><div className="paragraph-title">Timing</div><p className="no-margins">GTA 6 launch</p></div></div></div>
                 <div className="testimonial-item"><div><h3>How much will it cost?</h3><p>There are three plans. See the <Link to="/pricing" style={{textDecoration: 'underline'}}>pricing page</Link>.<DealOnly> Launch price is 40% off until Sunday 22 November.</DealOnly></p></div><div className="testimonial-user-holder"><div className="testimonial-user">07</div><div className="testimonial-content"><div className="paragraph-title">Pricing</div><p className="no-margins">Three plans</p></div></div></div>
