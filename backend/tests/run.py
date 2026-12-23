@@ -87,6 +87,7 @@ def main() -> int:
                 ("caption language: picked per video or streamer, translated line by line in sync", ["tests/test_caption_lang.py"]),
                 ("a style without captions or heading: never asked of the AI", ["tests/test_style_parts.py"]),
                 ("YouTube limits wait instead of failing; videos gone from YouTube stop showing as posted", ["tests/test_yt_limits.py"]),
+                ("what is working: views per clip and type, a winner only with enough clips", ["tests/test_insights.py"]),
                 ("video quality follows the style", ["tests/test_quality.py"]),
                 ("the streamer's cam found by the AI on real frames, checked", ["tests/test_facecam_ai.py"]),
                 ("admin account list, any size", ["tests/test_admin_users.py"]),
