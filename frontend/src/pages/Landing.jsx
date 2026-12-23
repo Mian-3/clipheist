@@ -67,6 +67,29 @@ export default function Landing() {
           <div className="hero-text-wrapper">
             <div className="logo-holder">
               <div className="logo-mask"><h1 className="logo-hero-text" aria-label="ClipHeist">ClipHeist</h1><div className="logo-hero-text logo-white" aria-hidden="true">ClipHeist</div></div>
+          <div className="hero-paragraph-holder">
+            <div className="hero-holder">
+              <div className="animate-on-load"><h2 className="h5-like no-margins" style={{fontSize: 'var(--h5)'}}>Drop your GTA 6 stream link. Get back clips ready to post.</h2></div>
+            </div>
+            <div className="hero-paragraph-container">
+              <div className="animate-on-load"><p>ClipHeist finds the best moments in your stream and cuts them into captioned vertical clips for TikTok, YouTube Shorts and Instagram Reels. No editing. Built for GTA 6 streamers and clippers.</p></div>
+              <div className="hero-button-holder">
+                <div className="animate-on-load">
+                  <a href="#waitlist" className="button js-to-waitlist">
+                    <div className="button-text-holder"><div className="button-text">Start clipping free</div><div className="button-text">Start clipping free</div></div>
+                    <span className="button-icon" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="#000" strokeWidth="1.6" fill="none" strokeLinecap="round"/></svg></span>
+                  </a>
+                </div>
+                <div className="animate-on-load">
+                  <a href="#how" className="button secondary">
+                    <div className="button-text-holder"><div className="button-text">How it works</div><div className="button-text">How it works</div></div>
+                    <div className="red-circle"></div>
+                  </a>
+                </div>
+              </div>
+              <div className="animate-on-load"><div className="hero-perks"><span><i></i>Early access</span><DealOnly><span><i></i>Launch discount</span></DealOnly><span><i></i>Free to join</span></div></div>
+            </div>
+          </div>
               <div className="hero-links-holder">
                 <div className="hero-content">
                   <div className="hero-content-holder">
@@ -91,30 +114,6 @@ export default function Landing() {
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-
-          <div className="hero-paragraph-holder">
-            <div className="hero-holder">
-              <div className="animate-on-load"><h2 className="h5-like no-margins" style={{fontSize: 'var(--h5)'}}>Drop your GTA 6 stream link. Get back clips ready to post.</h2></div>
-            </div>
-            <div className="hero-paragraph-container">
-              <div className="animate-on-load"><p>ClipHeist finds the best moments in your stream and cuts them into captioned vertical clips for TikTok, YouTube Shorts and Instagram Reels. No editing. Built for GTA 6 streamers and clippers.</p></div>
-              <div className="hero-button-holder">
-                <div className="animate-on-load">
-                  <a href="#waitlist" className="button js-to-waitlist">
-                    <div className="button-text-holder"><div className="button-text">Start clipping free</div><div className="button-text">Start clipping free</div></div>
-                    <span className="button-icon" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="#000" strokeWidth="1.6" fill="none" strokeLinecap="round"/></svg></span>
-                  </a>
-                </div>
-                <div className="animate-on-load">
-                  <a href="#how" className="button secondary">
-                    <div className="button-text-holder"><div className="button-text">How it works</div><div className="button-text">How it works</div></div>
-                    <div className="red-circle"></div>
-                  </a>
-                </div>
-              </div>
-              <div className="animate-on-load"><div className="hero-perks"><span><i></i>Early access</span><DealOnly><span><i></i>Launch discount</span></DealOnly><span><i></i>Free to join</span></div></div>
             </div>
           </div>
         </div>

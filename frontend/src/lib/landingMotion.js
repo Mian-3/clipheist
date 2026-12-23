@@ -40,9 +40,9 @@ export function initLandingMotion() {
   function finalCard(){
     const mobile = window.innerWidth < 768;
     const hero = document.querySelector('.hero').getBoundingClientRect();
-    const rails = document.querySelector('.hero-links-holder').getBoundingClientRect().top - hero.top;
+    const rails = document.querySelector('.hero-paragraph-holder').getBoundingClientRect().top - hero.top;
     const room = 2 * (rails - cardCenter()) - 40;
-    const h = Math.max(160, Math.min(window.innerHeight * (mobile ? .5 : .55), room));
+    const h = Math.max(160, Math.min(window.innerHeight * (mobile ? .34 : .42), room));
     return { width: mobile ? '82vw' : '45vw', height: h + 'px' };
   }
   function syncClip(){
